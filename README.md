@@ -12,7 +12,7 @@ IMPORTANT:
   <h3>Software Engineering Student · Full-Stack Developer · AI & Cloud Enthusiast</h3>
 
   <p>
-    <a href="https://www.linkedin.com/in/achraf-ayadi/">
+    <a href="https://www.linkedin.com/in/achraf-ayadi-904aba310">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="https://www.behance.net/achrafayadi">
@@ -130,7 +130,7 @@ A recyclable-waste collection platform connecting clients, drivers and administr
 
 I'm always interested in learning, collaborating on projects and discussing software development, AI and cloud technologies.
 
-- **LinkedIn:** [achraf-ayadi](https://www.linkedin.com/in/achraf-ayadi/)
+- **LinkedIn:** [achraf-ayadi](https://www.linkedin.com/in/achraf-ayadi-904aba310)
 - **Behance:** [achrafayadi](https://www.behance.net/achrafayadi)
 - **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/AchrafAyadi03)
 
