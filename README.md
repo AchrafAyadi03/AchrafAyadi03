@@ -18,7 +18,7 @@ IMPORTANT:
     <a href="https://www.behance.net/achrafayadi">
       <img src="https://img.shields.io/badge/Behance-Portfolio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" />
     </a>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <a href="https://github.com/AchrafAyadi03">
       <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
   </p>
