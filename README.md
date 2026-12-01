@@ -119,7 +119,7 @@ I'm always interested in learning, collaborating on projects and discussing soft
 
 - **LinkedIn:** [achraf-ayadi](https://www.linkedin.com/in/achraf-ayadi-904aba310)
 - **Behance:** [achrafayadi](https://www.behance.net/achrafayadi)
-- **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/AchrafAyadi03)
+- **GitHub:** [AchrafAyadi03](https://github.com/AchrafAyadi03)
 
 ---
 
