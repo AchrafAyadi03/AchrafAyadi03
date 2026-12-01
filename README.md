@@ -105,16 +105,19 @@ A recyclable-waste collection platform connecting clients, drivers and administr
 ## 📈 GitHub Overview
 
 <div align="center">
+
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AchrafAyadi03&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight"
-    alt="GitHub statistics"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=AchrafAyadi03&theme=tokyonight&show_icons=true"
+    alt="GitHub Stats"
+    width="49%"
   />
+
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AchrafAyadi03&layout=compact&hide_border=true&theme=tokyonight"
-    alt="Most used languages"
-    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AchrafAyadi03&theme=tokyonight&layout=compact"
+    alt="Top Languages"
+    width="49%"
   />
+
 </div>
 
 <div align="center">
